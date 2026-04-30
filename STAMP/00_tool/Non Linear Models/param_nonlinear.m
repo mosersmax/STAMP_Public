@@ -7,7 +7,7 @@
         disp('Remember to restore manually the step block from last simulation if you changed the disturbance, or delete and create a new model.')
     end
 
-    if  contains(input,'NET.Rl') % load input
+    if  contains(input,'NET.Rld') % load input
 
         % Compute disturbance value
         num = regexp(var_name{2},'\d*','match');
